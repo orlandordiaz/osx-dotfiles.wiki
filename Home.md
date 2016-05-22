@@ -7,3 +7,5 @@ Torrents - Transmission
 Browser - Chrome
 
 Music - iTunes
+
+Terminal - Solarized

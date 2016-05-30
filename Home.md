@@ -11,4 +11,4 @@ Music - iTunes
 Terminal - Solarized
 
 Math - MathType
-
+ - Make sure to enable Tex by going into Workspace Preferences --> Check "Allow TeX language entry from the keyboard"

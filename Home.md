@@ -9,3 +9,6 @@ Browser - Chrome
 Music - iTunes
 
 Terminal - Solarized
+
+Math - MathType
+
